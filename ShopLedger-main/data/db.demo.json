@@ -1,0 +1,31 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "products": [
+    {
+      "id": 1, "sku": "DEMO-001", "name": "Demo Basmati Rice 1kg",
+      "category": "Staples", "unit": "bag", "hsn": "1006",
+      "price": 120, "stock": 25, "reserved": 0, "reorderLevel": 5
+    },
+    {
+      "id": 2, "sku": "DEMO-002", "name": "Demo Ghee 500g",
+      "category": "Dairy", "unit": "jar", "hsn": "0405",
+      "price": 260, "stock": 12, "reserved": 0, "reorderLevel": 3
+    },
+    {
+      "id": 3, "sku": "DEMO-003", "name": "Demo Packaged Tea 250g",
+      "category": "Beverages", "unit": "pkt", "hsn": "0902",
+      "price": 150, "stock": 18, "reserved": 0, "reorderLevel": 4
+    }
+  ],
+  "orders": [],
+  "customers": [
+    {
+      "id": 1, "name": "Demo Customer", "phone": "0000000000",
+      "type": "Retail", "gstin": "", "creditLimit": 5000,
+      "openingBalance": 0, "totalBilled": 0, "totalSettled": 0
+    }
+  ],
+  "settlements": [],
+  "auditLog": []
+}
